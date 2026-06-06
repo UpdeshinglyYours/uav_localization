@@ -1,0 +1,26 @@
+[0.668s] Invoking command in '/home/disguised_as_updesh/geolocalization_ws/src/republisher': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/republisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/republisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/republisher build --build-base /home/disguised_as_updesh/geolocalization_ws/build/republisher/build install --record /home/disguised_as_updesh/geolocalization_ws/build/republisher/install.log --single-version-externally-managed install_data
+[0.832s] running egg_info
+[0.843s] writing ../../build/republisher/republisher.egg-info/PKG-INFO
+[0.843s] writing dependency_links to ../../build/republisher/republisher.egg-info/dependency_links.txt
+[0.843s] writing entry points to ../../build/republisher/republisher.egg-info/entry_points.txt
+[0.843s] writing requirements to ../../build/republisher/republisher.egg-info/requires.txt
+[0.843s] writing top-level names to ../../build/republisher/republisher.egg-info/top_level.txt
+[0.865s] reading manifest file '../../build/republisher/republisher.egg-info/SOURCES.txt'
+[0.866s] writing manifest file '../../build/republisher/republisher.egg-info/SOURCES.txt'
+[0.867s] running build
+[0.867s] running build_py
+[0.867s] copying republisher/jajaja.py -> /home/disguised_as_updesh/geolocalization_ws/build/republisher/build/lib/republisher
+[0.867s] copying republisher/__init__.py -> /home/disguised_as_updesh/geolocalization_ws/build/republisher/build/lib/republisher
+[0.867s] copying republisher/hahaha.py -> /home/disguised_as_updesh/geolocalization_ws/build/republisher/build/lib/republisher
+[0.867s] running install
+[0.870s] running install_lib
+[0.881s] running install_data
+[0.881s] copying resource/republisher -> /home/disguised_as_updesh/geolocalization_ws/install/republisher/share/ament_index/resource_index/packages
+[0.881s] copying package.xml -> /home/disguised_as_updesh/geolocalization_ws/install/republisher/share/republisher
+[0.881s] running install_egg_info
+[0.892s] removing '/home/disguised_as_updesh/geolocalization_ws/install/republisher/lib/python3.10/site-packages/republisher-0.0.0-py3.10.egg-info' (and everything under it)
+[0.892s] Copying ../../build/republisher/republisher.egg-info to /home/disguised_as_updesh/geolocalization_ws/install/republisher/lib/python3.10/site-packages/republisher-0.0.0-py3.10.egg-info
+[0.893s] running install_scripts
+[0.912s] Installing repub script to /home/disguised_as_updesh/geolocalization_ws/install/republisher/lib/republisher
+[0.912s] writing list of installed files to '/home/disguised_as_updesh/geolocalization_ws/build/republisher/install.log'
+[0.933s] Invoked command in '/home/disguised_as_updesh/geolocalization_ws/src/republisher' returned '0': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/republisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/republisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/republisher build --build-base /home/disguised_as_updesh/geolocalization_ws/build/republisher/build install --record /home/disguised_as_updesh/geolocalization_ws/build/republisher/install.log --single-version-externally-managed install_data

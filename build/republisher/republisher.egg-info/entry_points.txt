@@ -1,0 +1,2 @@
+[console_scripts]
+repub = republisher.jajaja:main

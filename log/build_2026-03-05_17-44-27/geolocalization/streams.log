@@ -1,0 +1,33 @@
+[0.670s] Invoking command in '/home/disguised_as_updesh/geolocalization_ws/src/geolocalization': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/geolocalization/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/geolocalization build --build-base /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build install --record /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/install.log --single-version-externally-managed install_data
+[0.775s] /home/disguised_as_updesh/.local/lib/python3.10/site-packages/setuptools/_distutils/dist.py:287: UserWarning: Unknown distribution option: 'tests_require'
+[0.776s]   warnings.warn(msg)
+[0.826s] running egg_info
+[0.835s] writing ../../build/geolocalization/geolocalization.egg-info/PKG-INFO
+[0.836s] writing dependency_links to ../../build/geolocalization/geolocalization.egg-info/dependency_links.txt
+[0.836s] writing entry points to ../../build/geolocalization/geolocalization.egg-info/entry_points.txt
+[0.836s] writing requirements to ../../build/geolocalization/geolocalization.egg-info/requires.txt
+[0.836s] writing top-level names to ../../build/geolocalization/geolocalization.egg-info/top_level.txt
+[0.854s] reading manifest file '../../build/geolocalization/geolocalization.egg-info/SOURCES.txt'
+[0.855s] writing manifest file '../../build/geolocalization/geolocalization.egg-info/SOURCES.txt'
+[0.855s] running build
+[0.855s] running build_py
+[0.855s] copying geolocalization/yolo_detector.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build/lib/geolocalization
+[0.855s] copying geolocalization/coordinate_transformer.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build/lib/geolocalization
+[0.855s] copying geolocalization/geolocalization.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build/lib/geolocalization
+[0.855s] copying geolocalization/__init__.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build/lib/geolocalization
+[0.855s] running install
+[0.857s] running install_lib
+[0.866s] copying /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build/lib/geolocalization/coordinate_transformer.py -> /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages/geolocalization
+[0.867s] byte-compiling /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages/geolocalization/coordinate_transformer.py to coordinate_transformer.cpython-310.pyc
+[0.867s] running install_data
+[0.867s] copying resource/geolocalization -> /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/share/ament_index/resource_index/packages
+[0.867s] copying package.xml -> /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/share/geolocalization
+[0.868s] copying launch/person_localization.launch.py -> /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/share/geolocalization/launch
+[0.868s] copying config/params.yaml -> /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/share/geolocalization/config
+[0.868s] running install_egg_info
+[0.878s] removing '/home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages/geolocalization-0.0.1-py3.10.egg-info' (and everything under it)
+[0.878s] Copying ../../build/geolocalization/geolocalization.egg-info to /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages/geolocalization-0.0.1-py3.10.egg-info
+[0.878s] running install_scripts
+[0.896s] Installing geolocalization script to /home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/geolocalization
+[0.896s] writing list of installed files to '/home/disguised_as_updesh/geolocalization_ws/build/geolocalization/install.log'
+[0.911s] Invoked command in '/home/disguised_as_updesh/geolocalization_ws/src/geolocalization' returned '0': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/geolocalization/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/geolocalization/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/geolocalization build --build-base /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/build install --record /home/disguised_as_updesh/geolocalization_ws/build/geolocalization/install.log --single-version-externally-managed install_data

@@ -1,0 +1,26 @@
+[0.651s] Invoking command in '/home/disguised_as_updesh/geolocalization_ws/src/geolocal': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/geolocal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/geolocal/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/geolocal build --build-base /home/disguised_as_updesh/geolocalization_ws/build/geolocal/build install --record /home/disguised_as_updesh/geolocalization_ws/build/geolocal/install.log --single-version-externally-managed install_data
+[0.796s] running egg_info
+[0.805s] writing ../../build/geolocal/geolocal.egg-info/PKG-INFO
+[0.805s] writing dependency_links to ../../build/geolocal/geolocal.egg-info/dependency_links.txt
+[0.805s] writing entry points to ../../build/geolocal/geolocal.egg-info/entry_points.txt
+[0.806s] writing requirements to ../../build/geolocal/geolocal.egg-info/requires.txt
+[0.806s] writing top-level names to ../../build/geolocal/geolocal.egg-info/top_level.txt
+[0.826s] reading manifest file '../../build/geolocal/geolocal.egg-info/SOURCES.txt'
+[0.827s] writing manifest file '../../build/geolocal/geolocal.egg-info/SOURCES.txt'
+[0.827s] running build
+[0.827s] running build_py
+[0.827s] copying geolocal/__init__.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocal/build/lib/geolocal
+[0.827s] copying geolocal/geolocal.py -> /home/disguised_as_updesh/geolocalization_ws/build/geolocal/build/lib/geolocal
+[0.827s] running install
+[0.830s] running install_lib
+[0.841s] running install_data
+[0.841s] copying resource/geolocal -> /home/disguised_as_updesh/geolocalization_ws/install/geolocal/share/ament_index/resource_index/packages
+[0.841s] copying package.xml -> /home/disguised_as_updesh/geolocalization_ws/install/geolocal/share/geolocal
+[0.841s] copying geolocal/best1.pt -> /home/disguised_as_updesh/geolocalization_ws/install/geolocal/share/geolocal/models
+[0.852s] running install_egg_info
+[0.862s] removing '/home/disguised_as_updesh/geolocalization_ws/install/geolocal/lib/python3.10/site-packages/geolocal-0.0.0-py3.10.egg-info' (and everything under it)
+[0.862s] Copying ../../build/geolocal/geolocal.egg-info to /home/disguised_as_updesh/geolocalization_ws/install/geolocal/lib/python3.10/site-packages/geolocal-0.0.0-py3.10.egg-info
+[0.863s] running install_scripts
+[0.884s] Installing geolocal script to /home/disguised_as_updesh/geolocalization_ws/install/geolocal/lib/geolocal
+[0.884s] writing list of installed files to '/home/disguised_as_updesh/geolocalization_ws/build/geolocal/install.log'
+[0.904s] Invoked command in '/home/disguised_as_updesh/geolocalization_ws/src/geolocal' returned '0': PYTHONPATH=/home/disguised_as_updesh/geolocalization_ws/build/geolocal/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/disguised_as_updesh/geolocalization_ws/install/geolocal/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/geolocal build --build-base /home/disguised_as_updesh/geolocalization_ws/build/geolocal/build install --record /home/disguised_as_updesh/geolocalization_ws/build/geolocal/install.log --single-version-externally-managed install_data
